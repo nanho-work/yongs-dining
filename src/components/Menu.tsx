@@ -4,6 +4,7 @@ import Image from 'next/image'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import DrinkMenu from './DrinkMenu'
 import MenuTabs, { type MenuTabId } from './MenuTabs'
+import MenuBookViewer from './MenuBookViewer'
 import { MENU_ITEMS } from '@/data/menuData'
 import { getPrimaryMenuImage, isMenuImagePlaceholder } from '@/lib/menu'
 
@@ -38,6 +39,7 @@ export default function Menu() {
   return (
     <section className="py-2" aria-labelledby="menu-page-title">
       <h1 id="menu-page-title" className="sr-only">메뉴</h1>
+      <MenuBookViewer />
       <MenuTabs selected={selectedCategory} onSelect={setSelectedCategory} />
 
       {selectedCategory === 'drink' ? (

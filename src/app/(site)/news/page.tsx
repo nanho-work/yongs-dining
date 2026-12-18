@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     description,
     url: `${SITE_URL}/news/`,
     siteName: '용스다이닝포차',
-    images: [{ url: '/mid2.webp', alt: '용스다이닝포차 매장 정면' }],
+    images: NEWS_ARTICLES.slice(0, 1).map((article) => ({ url: article.image, alt: article.imageAlt })),
     locale: 'ko_KR',
     type: 'website',
   },
