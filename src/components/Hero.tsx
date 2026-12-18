@@ -1,6 +1,7 @@
 import HomeHero from '@/components/sections/HomeHero'
 import SeasonalNotice from '@/components/sections/SeasonalNotice'
 import HomeFaq from '@/components/sections/HomeFaq'
+import HomeNews from '@/components/sections/HomeNews'
 import BlogPreviewSlider from './BlogPreviewSlider'
 
 export default function Hero() {
@@ -9,6 +10,7 @@ export default function Hero() {
       <HomeHero />
       <SeasonalNotice />
       <HomeFaq />
+      <HomeNews />
       <BlogPreviewSlider />
     </section>
   )

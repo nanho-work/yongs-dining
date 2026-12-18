@@ -57,6 +57,19 @@ export default function Menu() {
             const isFlipped = flippedId === menu.id
             const isPlaceholder = isMenuImagePlaceholder(image)
 
+            if (isPlaceholder) {
+              return (
+                <article key={menu.id} className="flex flex-col justify-center gap-3 rounded-2xl border border-amber-200 bg-white/90 p-5 shadow-sm sm:p-6">
+                  <div className="flex flex-wrap items-center gap-2">
+                    <h3 className="break-keep text-lg font-bold text-neutral-950">{menu.title}</h3>
+                    {menu.badge && <span className="rounded-full bg-red-600 px-2.5 py-1 text-[11px] font-bold text-white">{menu.badge}</span>}
+                  </div>
+                  {menu.description && <p className="whitespace-pre-line break-keep text-sm leading-6 text-neutral-600">{menu.description}</p>}
+                  <p className="font-bold text-red-700">{menu.price}</p>
+                </article>
+              )
+            }
+
             return (
               <article
                 key={menu.id}
@@ -81,13 +94,8 @@ export default function Menu() {
                         fill
                         sizes="100vw"
                         priority={index === 0}
-                        className={isPlaceholder ? 'object-contain bg-neutral-100 p-6' : 'object-cover'}
+                        className="object-cover"
                       />
-                      {isPlaceholder && (
-                        <span className="absolute top-3 right-3 rounded-full bg-neutral-800/80 px-2.5 py-1 text-[11px] font-medium text-white">
-                          사진 준비중
-                        </span>
-                      )}
 
                       <div className="absolute inset-x-0 bottom-0 bg-black/65 text-white p-3">
                         <h3 className="text-sm font-semibold">{menu.title}</h3>
@@ -141,15 +149,9 @@ export default function Menu() {
                     fill
                     sizes="(max-width: 1023px) 100vw, 50vw"
                     priority={index === 0}
-                    className={isPlaceholder ? 'object-contain bg-neutral-100 p-8' : 'object-cover'}
+                    className="object-cover"
                   />
                   <div className="absolute inset-0 bg-gradient-to-r from-neutral-900/85 via-neutral-900/45 to-transparent" />
-
-                  {isPlaceholder && (
-                    <span className="absolute top-3 right-3 rounded-full bg-neutral-800/80 px-2.5 py-1 text-[11px] font-medium text-white">
-                      사진 준비중
-                    </span>
-                  )}
 
                   <div className="absolute inset-y-0 left-0 w-[54%] p-4 text-white flex flex-col">
                     <h3 className="text-lg font-bold">{menu.title}</h3>

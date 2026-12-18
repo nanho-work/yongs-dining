@@ -2,12 +2,12 @@ import { STORE_INFO } from '@/constants/store'
 
 export const HOME_HERO_IMAGES = [
   {
-    src: '/hero-real-hanwoo-tofu-jeongol.webp',
-    alt: '용스다이닝포차 리얼 한우두부전골',
+    src: '/menu-hanwoo-tofu-jeongol.webp',
+    alt: '용스다이닝포차 한우 두부전골',
   },
   {
-    src: '/hero-boiled-pork-tofu.webp',
-    alt: '용스다이닝포차 수제 두부보쌈',
+    src: '/menu-octopus-bossam.webp',
+    alt: '용스다이닝포차 용스 문어보쌈 4합',
   },
 ] as const
 
@@ -19,5 +19,5 @@ export const HOME_HERO_POINTS = [
 export const FEATURED_MENU_IDS = [
   'real-hanwoo-tofu-jeongol',
   'bomb-tofu-duruchigi',
-  'boiled-pork-tofu',
+  'octopus-bossam',
 ] as const

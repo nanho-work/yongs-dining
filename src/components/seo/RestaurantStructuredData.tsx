@@ -42,7 +42,7 @@ const restaurantStructuredData = {
   description: STORE_INFO.description,
   url: `${SITE_URL}/location/`,
   image: [
-    `${SITE_URL}/hero-real-hanwoo-tofu-jeongol.webp`,
+    `${SITE_URL}/menu-hanwoo-tofu-jeongol.webp`,
     `${SITE_URL}/location.webp`,
   ],
   telephone: `+82-${STORE_INFO.phoneHref.slice(1, 3)}-${STORE_INFO.phoneHref.slice(3, 7)}-${STORE_INFO.phoneHref.slice(7)}`,

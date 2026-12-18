@@ -24,14 +24,14 @@ const blogs: Blog[] = [
         url: 'https://blog.naver.com/awh1575/223864421218',
     },
     {
-        title: '고객 c 블로그',
-        src: '/blog3.jpg',
-        url: 'https://blog.naver.com/on_wha/223804078945',
+        title: '용스다이닝포차 매장 입구',
+        src: '/mid2.webp',
+        url: 'https://blog.naver.com/rachel1219/223909173336',
     },
     {
-        title: '고객 d 블로그',
-        src: '/blog4.jpeg',
-        url: 'https://blog.naver.com/dingguul/223801321511',
+        title: '용스다이닝포차 매장 내부',
+        src: '/mid1.webp',
+        url: 'https://blog.naver.com/pigtongtong_/223964884096',
     },
     {
         title: '고객 e 블로그',

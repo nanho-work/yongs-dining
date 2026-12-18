@@ -19,5 +19,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: `${SITE_URL}/location/`,
       lastModified: LAST_UPDATED,
     },
+    {
+      url: `${SITE_URL}/news/`,
+      lastModified: LAST_UPDATED,
+    },
   ]
 }

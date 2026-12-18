@@ -5,9 +5,9 @@ import Link from 'next/link'
 import { useAutoCarousel } from '@/hooks/useAutoCarousel'
 
 const images = [
-  '/hero-real-hanwoo-tofu-jeongol.webp',
+  '/menu-hanwoo-tofu-jeongol.webp',
   '/menu-manhattan-canape.webp',
-  '/hero-boiled-pork-tofu.webp',
+  '/menu-octopus-bossam.webp',
   '/menu-hotteok-icecream.webp',
 ]
 

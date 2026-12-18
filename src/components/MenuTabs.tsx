@@ -2,7 +2,7 @@
 
 import { useEffect, useRef } from 'react'
 
-export type MenuTabId = 'all' | 'main-tofu' | 'main-etc' | 'side' | 'set' | 'drink'
+export type MenuTabId = 'all' | 'new' | 'main-tofu' | 'main-etc' | 'side' | 'solo' | 'set' | 'drink'
 
 type Tab = {
   id: MenuTabId
@@ -16,9 +16,11 @@ type Props = {
 
 const tabs: Tab[] = [
   { id: 'all', label: '전체메뉴' },
+  { id: 'new', label: '신메뉴' },
   { id: 'main-tofu', label: 'MAIN 두부요리' },
   { id: 'main-etc', label: '그외 메인요리' },
   { id: 'side', label: 'SIDE MENU' },
+  { id: 'solo', label: '혼술 메뉴' },
   { id: 'set', label: 'SET MENU' },
   { id: 'drink', label: '주류' },
 ]
@@ -46,9 +48,9 @@ export default function MenuTabs({ selected, onSelect }: Props) {
   }
 
   return (
-    <div className="relative w-full overflow-x-auto overflow-y-hidden border-b border-black/80 lg:overflow-x-visible">
+    <div className="relative w-full overflow-x-auto overflow-y-hidden border-b border-black/80">
       <div
-        className="flex min-w-max justify-start whitespace-nowrap px-2 lg:min-w-0 lg:justify-center lg:px-0"
+        className="flex min-w-max justify-start whitespace-nowrap px-2 xl:justify-center xl:px-0"
         role="tablist"
         aria-label="메뉴 카테고리"
       >

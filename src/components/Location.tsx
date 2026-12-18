@@ -28,12 +28,12 @@ const RECOMMENDATIONS = [
 const SIGNATURE_MENUS = [
   '한우두부전골',
   '300g 폭탄 두부두루치기',
-  '수제두부완자',
-  '편백두부보쌈 5합',
+  '10cm 수제두부완자 & 참나물 샐러드',
+  '용스 문어보쌈 4합',
 ] as const
 
 const SIDE_MENUS = [
-  '누룽지오징어순대',
+  '속초 누룽지 오징어순대',
   '맨하탄 카나페',
   '꿀호떡 아이스크림',
 ] as const
